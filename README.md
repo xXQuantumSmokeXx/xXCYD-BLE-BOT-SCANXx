@@ -3,6 +3,8 @@
 Bluetooth awareness scanner for CYD (Cheap Yellow Display) — finds nearby BLE and Classic
 devices, works out who they are, and shows them in a live device list.
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-xXSmokeXx-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/xXSmokeXx)
+
 ![Main Screen](Screenshots/Main-Screen.png)
 
 ## Features
