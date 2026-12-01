@@ -1,0 +1,6 @@
+CYD-BLE-BOT-SCAN journal
+========================
+
+Dated session entries, oldest first. TODO.md keeps the version checklist; this
+file keeps the reasoning that does not fit on a checklist and the traps worth
+remembering.
